@@ -1,0 +1,1 @@
+Colocá acá tus imágenes con estos nombres:\nreloj-hero.png\nreloj-dark.png\nreloj-macro.png\nreloj-muneca.png\nu1-rose.png\nreloj-back.png\n

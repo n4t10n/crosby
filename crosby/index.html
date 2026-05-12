@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crosby | Rediseño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <header class="header">
+  <a class="logo-link" href="#">
+    <img class="logo-img" src="logo-de-letras-blancas.png" alt="Crosby">
+  </a>
+
+  <nav class="nav">
+  <a class="nav-link active" href="#">Inicio</a>
+  <a class="nav-link" href="#">Visítanos</a>
+  <a class="nav-link" href="#">Catálogo</a>
+  <a class="nav-link" href="#">U Line</a>
+  <a class="nav-link" href="#">T Line</a>
+  <a class="nav-link" href="#">N Line</a>
+  <a class="nav-link" href="#">M Line</a>
+  <a class="nav-link" href="#">S Line</a>
+  <a class="nav-link" href="#">Contacto</a>
+</nav>
+</header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+  <div class="hero-bg-text" id="heroBgText">U Line</div>
+
+  <img 
+    class="hero-watch" 
+    id="heroWatch"
+    src="./assets/u-line-gold.png" 
+    alt="Reloj Crosby"
+  />
+
+  <div class="hero-info" id="heroInfo">
+    <p class="eyebrow" id="heroTitle">U Line - Gold</p>
+    <p class="hero-subtitle" id="heroSubtitle">Clásico · Two-Tone</p>
+  </div>
+
+  <a class="hero-button" id="heroButton" href="#productos">Ir a la colección</a>
+</section>
+
+    <!-- SEARCH BAR -->
+    <section class="search-area">
+  <div class="search-container">
+    <div class="search-box">
+      <i class="search-icon" data-lucide="search"></i>
+      <input type="text" placeholder="Buscar" />
+    </div>
+
+    <div class="search-actions">
+  <button class="icon-button icon-label" aria-label="Login">
+  <i data-lucide="user"></i>
+  <span>Ingresar</span>
+</button>
+
+  <button class="icon-button icon-label cart-button" aria-label="Carrito">
+  <i data-lucide="shopping-bag"></i>
+  <span>Carrito</span>
+  <small>0</small>
+</button>
+</div>
+  </div>
+</section>
+
+    <!-- VALUE -->
+    <section class="split-section reveal reveal-up">
+      <div class="split-image">
+        <img src="./assets/reloj-dark.png" alt="Reloj Crosby en fondo oscuro" />
+      </div>
+
+      <div class="split-content">
+        <h2>Diseñado para rendir en cualquier contexto</h2>
+        <p>Materiales seleccionados, estética versátil y un funcionamiento pensado para el uso diario.</p>
+        <span>“T1 White”</span>
+      </div>
+    </section>
+
+    <!-- MATERIALS -->
+    <section class="materials reveal reveal-zoom">
+      <img src="./assets/reloj-macro.png" alt="Detalle macro del reloj Crosby" />
+
+      <div class="materials-content">
+        <h2>Materiales que marcan la diferencia</h2>
+        <p>
+          Titanio, acero inoxidable y cristal de alta resistencia.
+          Cada componente cumple una función: durar, responder y mantener su presencia con el tiempo.
+        </p>
+      </div>
+
+      <div class="pill">Cada detalle pensado para acompañarte todos los días</div>
+    </section>
+
+    <!-- LIFESTYLE -->
+    <section class="lifestyle reveal reveal-right">
+      <img src="./assets/reloj-muneca.png" alt="Reloj Crosby en muñeca" />
+
+      <div class="lifestyle-content">
+        <h2>Precisión japonesa en cada movimiento</h2>
+        <p>Componentes confiables que garantizan funcionamiento constante y durabilidad real.</p>
+        <a class="secondary-button button-with-icon" href="#productos">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+    <path d="M8 8h8"></path>
+    <path d="M8 12h8"></path>
+    <path d="M8 16h5"></path>
+  </svg>
+  <span>Ver catálogo</span>
+</a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="productos" class="products reveal reveal-up">
+      <h2>Modelos seleccionados</h2>
+
+      <div class="product-grid">
+        <article class="product-card">
+  <span class="badge">Envío gratis</span>
+
+  <div class="product-image-box">
+  <img class="product-img img-default" src="./assets/u1-rose-1.png" alt="Crosby U1 Rose">
+  <img class="product-img img-hover" src="./assets/u1-rose-2.png" alt="Crosby U1 Rose vista alternativa">
+</div>
+
+  <div class="product-info">
+    <h3>CROSBY U1 ROSE</h3>
+    <p>Clásico · Two-Tone</p>
+    <strong>$450.000.-</strong>
+    <small>6 cuotas sin interés</small>
+    <button>Comprar ahora</button>
+  </div>
+        </article>
+
+        <article class="product-card">
+  <span class="badge">Envío gratis</span>
+
+  <div class="product-image-box">
+  <img class="product-img img-default" src="./assets/u1-gold-1.png" alt="Crosby U1 Gold">
+  <img class="product-img img-hover" src="./assets/u1-gold-2.png" alt="Crosby U1 Gold vista alternativa">
+</div>
+
+  <div class="product-info">
+    <h3>CROSBY U1 GOLD</h3>
+    <p>Clásico · Two-Tone</p>
+    <strong>$450.000.-</strong>
+    <small>6 cuotas sin interés</small>
+    <button>Comprar ahora</button>
+  </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PREVIEW -->
+    <section class="preview reveal reveal-left">
+      <img src="./assets/reloj-back.png" alt="Dorso del reloj Crosby" />
+
+      <div>
+        <h2>Encontrá tu <strong>Crosby</strong></h2>
+        <p>Explorá en contexto antes de elegir.</p>
+        <a class="preview-button button-with-icon" href="#">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"></path>
+    <circle cx="12" cy="12" r="3"></circle>
+  </svg>
+  <span>Previsualizar modelos</span>
+</a>
+      </div>
+    </section>
+
+<section class="instagram-section reveal reveal-up">
+  <div class="instagram-header">
+    <h2>Crosby en escena</h2>
+    <p>Inspiración, lanzamientos y formas de llevar tu reloj.</p>
+  </div>
+
+  <div class="instagram-grid">
+    <a class="instagram-card instagram-card-large" href="https://www.instagram.com/reel/DYPcVKYxa9E/" target="_blank">
+      <img src="./assets/instagram-1.jpg" alt="Post de Instagram Crosby">
+      <div class="instagram-overlay">
+        <span>Ver publicación</span>
+      </div>
+    </a>
+
+    <a class="instagram-card" href="https://www.instagram.com/p/DYNRGouEXQY/" target="_blank">
+      <img src="./assets/instagram-2.jpg" alt="Post de Instagram Crosby">
+      <div class="instagram-overlay">
+        <span>Ver publicación</span>
+      </div>
+    </a>
+
+    <a class="instagram-card" href="https://www.instagram.com/reel/DYFI4J3xnne/" target="_blank">
+      <img src="./assets/instagram-3.jpg" alt="Post de Instagram Crosby">
+      <div class="instagram-overlay">
+        <span>Ver publicación</span>
+      </div>
+    </a>
+
+    <a class="instagram-card" href="https://www.instagram.com/p/DYAAD7qkRsn/" target="_blank">
+      <img src="./assets/instagram-4.jpg" alt="Post de Instagram Crosby">
+      <div class="instagram-overlay">
+        <span>Ver publicación</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-column">
+      <a href="#">Manuales</a>
+      <a href="#">Cómo comprar</a>
+      <a href="#">Visítanos</a>
+    </div>
+
+    <div class="footer-brand">
+      <button class="scroll-top" id="scrollTopBtn" aria-label="Volver arriba">
+    <i data-lucide="chevron-up"></i>
+  </button>
+      <img class="logo-img-footer" src="logo-de-letras-blancas.png" alt="Crosby">
+      <p>Defensa de las y los consumidores. Para reclamos ingresá acá.</p>
+      <a href="#">Botón de arrepentimiento</a>
+    </div>
+
+    <div class="footer-column">
+      <a href="#">Devoluciones</a>
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+    </div>
+
+  </footer>
+
+  <script>
+  const models = [
+    {
+      title: "U Line - Gold",
+      subtitle: "Clásico · Two-Tone",
+      bgText: "U Line",
+      image: "./assets/u-line-gold.png",
+      theme: "hero-u-line",
+      watchClass: "watch-center",
+      infoClass: "info-left",
+      buttonClass: "button-beige"
+    },
+    {
+      title: "T Line - White",
+      subtitle: "Cronógrafo · Titanio",
+      bgText: "T Line",
+      image: "./assets/t-line-white.png",
+      theme: "hero-t-line",
+      watchClass: "watch-center",
+      infoClass: "info-left",
+      buttonClass: "button-silver"
+    },
+
+    {
+      title: "N Line - Black",
+      subtitle: "Automático · Skeleton",
+      bgText: "N Line",
+      image: "./assets/n-line-black.png",
+      theme: "hero-t-line",
+      watchClass: "watch-center",
+      infoClass: "info-left",
+      buttonClass: "button-dark"
+    },
+    
+    {
+  title: "M Line - Green",
+  subtitle: "Cronógrafo · Urbano",
+  bgText: "M Line",
+  image: "./assets/m-line-green.png",
+  theme: "hero-m-line",
+  watchClass: "watch-m-green",
+  infoClass: "info-m-green",
+  buttonClass: "button-green button-m-green"
+},
+{
+  title: "S Line - Black",
+  subtitle: "Cronógrafo · Deportivo",
+  bgText: "S Line",
+  image: "./assets/s-line-black.png",
+  theme: "hero-s-line",
+  watchClass: "watch-s-black",
+  infoClass: "info-s-black",
+  buttonClass: "button-red button-s-black"
+}
+  ];
+
+  const hero = document.getElementById("hero");
+  const heroWatch = document.getElementById("heroWatch");
+  const heroTitle = document.getElementById("heroTitle");
+  const heroSubtitle = document.getElementById("heroSubtitle");
+  const heroBgText = document.getElementById("heroBgText");
+  const heroInfo = document.getElementById("heroInfo");
+  const heroButton = document.getElementById("heroButton");
+
+  let currentIndex = 0;
+
+  function clearClasses() {
+  hero.className = "hero";
+
+  heroWatch.className = "";
+  heroWatch.classList.add("hero-watch");
+
+  heroInfo.className = "";
+  heroInfo.classList.add("hero-info");
+
+  heroButton.className = "";
+  heroButton.classList.add("hero-button");
+}
+
+  function applyModel(model) {
+  clearClasses();
+
+  hero.classList.add(model.theme);
+
+  heroWatch.classList.add(model.watchClass);
+
+  heroInfo.classList.add(model.infoClass);
+
+  model.buttonClass
+    .split(" ")
+    .forEach(cls => heroButton.classList.add(cls));
+
+  heroWatch.src = model.image;
+
+  heroTitle.textContent = model.title;
+  heroSubtitle.textContent = model.subtitle;
+  heroBgText.textContent = model.bgText;
+}
+
+  function changeHeroModel() {
+    currentIndex = (currentIndex + 1) % models.length;
+    const model = models[currentIndex];
+
+    hero.classList.add("hero-transitioning");
+
+    setTimeout(() => {
+      applyModel(model);
+      hero.classList.remove("hero-transitioning");
+    }, 450);
+  }
+
+  applyModel(models[0]);
+  setInterval(changeHeroModel, 4000);
+</script>
+<script>
+  const revealElements = document.querySelectorAll(".reveal");
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+      } else {
+        entry.target.classList.remove("is-visible");
+      }
+    });
+  }, {
+    threshold: 0.18
+  });
+
+  revealElements.forEach((el) => revealObserver.observe(el));
+</script>
+
+<script>
+  lucide.createIcons();
+</script>
+
+<script>
+  const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+  scrollTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+</html>
